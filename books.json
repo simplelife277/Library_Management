@@ -1,0 +1,9 @@
+[
+    {
+        "book_id": "12",
+        "title": "god",
+        "author": "saro",
+        "is_issued": false,
+        "issued_to": null
+    }
+]
